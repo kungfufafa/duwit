@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "finance",
-    "slug": "finance",
+    "name": "duwit",
+    "slug": "duwit",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "finance",
+    "scheme": "duwit",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
